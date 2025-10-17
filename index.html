@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中医药科普 - 舌诊知识</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #2a6e3f;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .intro {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .intro p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            background-color: #3a8e55;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .card-header h2 {
+            font-size: 1.8rem;
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+        }
+        
+        .card-body p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        
+        .image-placeholder {
+            background-color: #f0f0f0;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+            border: 2px dashed #ccc;
+        }
+        
+        .image-placeholder span {
+            color: #777;
+            font-size: 1rem;
+        }
+        
+        footer {
+            background-color: #2a6e3f;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>中医药科普 - 舌诊知识</h1>
+        <p class="subtitle">探索舌诊的奥秘：舌神、舌色与舌形</p>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <p>舌诊是中医诊断学中的重要组成部分，通过观察舌头的形态、颜色、质地等变化，可以了解人体脏腑的生理功能和病理变化。</p>
+            <p>下面将详细介绍舌诊的三个主要方面：舌神、舌色和舌形。</p>
+        </section>
+        
+        <div class="content-grid">
+            <!-- 舌神部分 -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>舌神</h2>
+                </div>
+                <div class="card-body">
+                    <p>舌神是指舌体的神气、活力，主要通过舌体的荣枯、灵动与否来体现。舌神反映了人体正气的盛衰和病情的轻重。</p>
+                    
+                    <div class="image-placeholder">
+                        <span>[此处可插入舌神相关图片]</span>
+                    </div>
+                    
+                    <p><strong>荣舌：</strong>舌体红润、灵动、有光泽，表明正气充足，病情较轻，预后良好。</p>
+                    <p><strong>枯舌：</strong>舌体干枯、晦暗、无光泽，表明正气衰败，病情较重，预后较差。</p>
+                    <p>观察舌神有助于判断疾病的预后和转归，是舌诊中不可忽视的重要环节。</p>
+                </div>
+            </div>
+            
+            <!-- 舌色部分 -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>舌色</h2>
+                </div>
+                <div class="card-body">
+                    <p>舌色是指舌体的颜色，正常舌色为淡红色。舌色的变化可以反映气血的盛衰、病邪的性质以及病位的深浅。</p>
+                    
+                    <div class="image-placeholder">
+                        <span>[此处可插入舌色相关图片]</span>
+                    </div>
+                    
+                    <p><strong>淡白舌：</strong>舌色较正常浅淡，主气血两虚、阳虚。</p>
+                    <p><strong>红舌：</strong>舌色较正常深，呈鲜红色，主热证。</p>
+                    <p><strong>绛舌：</strong>舌色深红，主热入营血、阴虚火旺。</p>
+                    <p><strong>青紫舌：</strong>舌色青紫或见瘀斑，主血行不畅、瘀血内停。</p>
+                    <p>通过观察舌色变化，可以判断疾病的性质和病位，为辨证论治提供重要依据。</p>
+                </div>
+            </div>
+            
+            <!-- 舌形部分 -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>舌形</h2>
+                </div>
+                <div class="card-body">
+                    <p>舌形是指舌体的形状，包括舌的大小、厚薄、老嫩以及特殊形态变化。舌形可以反映脏腑的虚实和气血的盛衰。</p>
+                    
+                    <div class="image-placeholder">
+                        <span>[此处可插入舌形相关图片]</span>
+                    </div>
+                    
+                    <p><strong>老舌：</strong>舌质纹理粗糙，形色坚敛，主实证。</p>
+                    <p><strong>嫩舌：</strong>舌质纹理细腻，形色浮胖，主虚证。</p>
+                    <p><strong>胖大舌：</strong>舌体较正常胖大，主水湿痰饮。</p>
+                    <p><strong>瘦薄舌：</strong>舌体较正常瘦小，主气血两虚、阴虚。</p>
+                    <p><strong>裂纹舌：</strong>舌面有各种形状的裂纹，主精血亏虚。</p>
+                    <p>观察舌形变化有助于判断疾病的虚实和病邪的性质。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>中医药科普网站 &copy; 2023 - 传承中医文化，服务大众健康</p>
+    </footer>
+</body>
+</html>
