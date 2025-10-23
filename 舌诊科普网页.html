@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中医舌诊科普</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "宋体", "SimSun", serif;
+            background-color: #fef9e7; /* 浅黄色背景 */
+            color: #5c3d1e; /* 深棕色文字 */
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fffef0; /* 更浅的黄色 */
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(92, 61, 30, 0.1);
+            padding: 30px;
+            border: 1px solid #e6d7b3;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #d4b96a;
+        }
+        
+        h1 {
+            color: #8b4513; /* 深棕色标题 */
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #a67c52;
+            font-style: italic;
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+            line-height: 1.8;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #d4b96a;
+        }
+        
+        .tab {
+            padding: 12px 25px;
+            background-color: #f5e8c8;
+            border: 1px solid #d4b96a;
+            border-bottom: none;
+            border-radius: 8px 8px 0 0;
+            margin: 0 5px;
+            cursor: pointer;
+            font-weight: bold;
+            color: #8b4513;
+            transition: all 0.3s;
+        }
+        
+        .tab:hover {
+            background-color: #e9d9b0;
+        }
+        
+        .tab.active {
+            background-color: #d4b96a;
+            color: #fff;
+        }
+        
+        .content-section {
+            display: none;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            border: 1px solid #e6d7b3;
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        h2 {
+            color: #8b4513;
+            border-left: 5px solid #d4b96a;
+            padding-left: 15px;
+            margin: 25px 0 15px;
+        }
+        
+        h3 {
+            color: #a67c52;
+            margin: 20px 0 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed #e6d7b3;
+        }
+        
+        .concept {
+            margin-bottom: 25px;
+            padding: 15px;
+            background-color: #fef9e7;
+            border-radius: 6px;
+            border-left: 3px solid #d4b96a;
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #f5e8c8;
+            border: 2px dashed #d4b96a;
+            border-radius: 6px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #a67c52;
+            margin: 15px 0;
+            font-style: italic;
+        }
+        
+        .feature-list {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        .feature-list li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .feature-list li:before {
+            content: "•";
+            color: #d4b96a;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #d4b96a;
+            color: #a67c52;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-tabs {
+                flex-direction: column;
+            }
+            
+            .tab {
+                margin-bottom: 5px;
+                border-radius: 8px;
+                border-bottom: 1px solid #d4b96a;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>中医舌诊科普</h1>
+            <p class="subtitle">望舌知健康 · 识舌辨体质</p>
+        </header>
+        
+        <div class="intro">
+            <p>舌诊是中医诊断学中的重要组成部分，通过观察舌质、舌苔的变化，可以了解人体脏腑气血的盛衰、病邪的性质及病位的深浅。本网站将为您详细介绍舌诊的四大要素：舌神、舌色、舌形和舌态。</p>
+        </div>
+        
+        <div class="nav-tabs">
+            <div class="tab active" data-target="tongue-spirit">一、舌神</div>
+            <div class="tab" data-target="tongue-color">二、舌色</div>
+            <div class="tab" data-target="tongue-shape">三、舌形</div>
+            <div class="tab" data-target="tongue-state">四、舌态</div>
+        </div>
+        
+        <!-- 舌神部分 -->
+        <section id="tongue-spirit" class="content-section active">
+            <h2>舌神</h2>
+            <p>舌神是指舌质所表现出的神气、光泽，反映人体正气的盛衰和疾病的预后。</p>
+            
+            <div class="concept">
+                <h3>有神（荣舌）</h3>
+                <img src="images/rongshe.jpg"
+                 alt="荣舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌色红润，鲜明光泽，活动自如</li>
+                    <li><strong>临床意义：</strong>病情轻浅，预后良好</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>无神（枯舌）</h3>
+                <img src="images/kushe.jpg"
+                 alt="枯舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌色晦暗，干枯无泽，活动呆滞</li>
+                    <li><strong>临床意义：</strong>病情较重，预后凶险</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 舌色部分 -->
+        <section id="tongue-color" class="content-section">
+            <h2>舌色</h2>
+            <p>舌色是指舌质的颜色，主要反映人体气血的盛衰、病邪的性质及病位的深浅。</p>
+            
+            <div class="concept">
+                <h3>淡红舌</h3>
+                <img src="images/danhongshe.jpg"
+                 alt="淡红舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>不深不浅，白中透红</li>
+                    <li><strong>临床意义：</strong>气血充足（正常人）；病轻（患者）</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>淡白舌</h3>
+                <img src="images/danbaishe.jpg"
+                 alt="淡白舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>较淡红舌浅淡，甚至全无血色（枯白舌）</li>
+                    <li><strong>临床意义：</strong>虚证-气血两虚；寒证-阳虚（枯白舌-脱血夺气）</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>红、绛舌</h3>
+                <img src="images/hongjiangshe.jpg"
+                 alt="红绛舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>红舌较淡红舌为深；绛舌较红舌更深（暗）</li>
+                    <li><strong>临床意义：</strong>邪热亢盛，阴虚水涸，热入营血</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>青、紫舌</h3>
+                <img src="images/qingzi.jpg"
+                 alt="青紫舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>青舌色如"青筋"；紫舌舌色紫暗（局部青紫-瘀斑、点舌）</li>
+                    <li><strong>临床意义：</strong>主血瘀；先心病；食物中毒。热壅血瘀-绛紫而干；寒凝血瘀-淡紫湿润</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 舌形部分 -->
+        <section id="tongue-shape" class="content-section">
+            <h2>舌形</h2>
+            <p>舌形是指舌体的形态，反映人体脏腑功能状态和气血津液的盈亏。</p>
+            
+            <div class="concept">
+                <h3>苍老舌</h3>
+                <img src="images/canglaoshe.jpg"
+                 alt="苍老舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌质纹理粗糙，形色坚敛、苍老干燥</li>
+                    <li><strong>临床意义：</strong>实证、热证</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>娇嫩舌</h3>
+                <img src="images/jiaonenshe.jpg"
+                 alt="娇嫩舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌质纹理细腻，形色娇嫩、浮胖</li>
+                    <li><strong>临床意义：</strong>虚证、寒证</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>胖大舌</h3>
+                <img src="images/pangdashe.jpg"
+                 alt="胖大舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌体较正常舌增大，舌边有齿痕</li>
+                    <li><strong>临床意义：</strong>阳虚水湿内停、湿热蕴结</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>瘦薄舌</h3>
+                <img src="images/shouboshe.jpg"
+                 alt="瘦薄舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌体较正常舌瘦小面薄</li>
+                    <li><strong>临床意义：</strong>气血两虚，热盛伤副，阴虚火</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>裂纹舌</h3>
+               <img src="images/liewenshe.jpg"
+                 alt="裂纹舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌面裂纹、裂沟</li>
+                    <li><strong>临床意义：</strong>血虚、阴虚</li>
+                    <li><strong>特殊：</strong>先天性裂纹</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>点刺舌</h3>
+                <img src="images/diancishe.jpg"
+                 alt="点刺舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>点（蕈状乳头增大增多）；刺（蕈状乳头增大高突）</li>
+                    <li><strong>临床意义：</strong>脏腑热盛（舌尖-心火亢盛；舌边-肝胆火盛；舌中-胃肠热盛）；血分热盛（热盛-鲜红；血瘀-绛紫）</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>芒刺舌</h3>
+                <img src="images/mangcishe.jpg"
+                 alt="芒刺舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌上有很多红刺，群集凸出舌面，似草，莓样高起，摸之碍手</li>
+                    <li><strong>临床意义：</strong>热盛</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>齿痕舌</h3>
+                <img src="images/chihenshe.jpg"
+                 alt="齿痕舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>舌象特征：</strong>舌体边缘有牙齿压迫痕迹</li>
+                    <li><strong>临床意义：</strong>阳虚湿停(胖大)；脾虚气血不足(不胖)</li>
+                    <li><strong>特殊：</strong>先天性齿痕舌</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 舌态部分 -->
+        <section id="tongue-state" class="content-section">
+            <h2>舌态</h2>
+            <p>舌态是指舌体的动态变化，反映人体经络功能状态和疾病的发展趋势。</p>
+            
+            <div class="concept">
+                <h3>强硬舌</h3>
+                <img src="images/qiangyingshe.jpg"
+                 alt="强硬舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌体强硬，运动失灵，伸缩不便，或不能转动</li>
+                    <li><strong>临床意义：</strong>高热伤津，热入心包，风痰阻络</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>痿软舌</h3>
+                <img src="images/weiruanshe.jpg"
+                 alt="痿软舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌肌萎缩，舌体软弱，伸卷无力，不能自由转动</li>
+                    <li><strong>临床意义：</strong>气血两虚，阴液亏极，热病后期阴伤</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>颤动舌</h3>
+              <img src="images/chandongshe.jpg"
+                 alt="颤动舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌体震颤，不能自主，轻则仅在伸舌时颤动，重则在不伸舌时亦颤动不宁</li>
+                    <li><strong>临床意义：</strong>气血两虚，肝风内动，酒毒</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>歪斜舌</h3>
+                <img src="images/waixieshe.jpg"
+                 alt="歪斜舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌体伸出时偏向一侧</li>
+                    <li><strong>临床意义：</strong>中风或中风先兆</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>短缩舌</h3>
+                <img src="images/duansuoshe.jpg"
+                 alt="短缩舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌体卷曲短缩，不能伸出口外，甚则难于抵齿</li>
+                    <li><strong>临床意义：</strong>寒凝筋脉，气血两虚，风邪夹痰，热病伤津</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>弄舌</h3>
+                <img src="images/nongshe.jpg"
+                 alt="弄舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌伸出口外，又立即缩回口内，或舌舐口唇上下左右，掉动不宁</li>
+                    <li><strong>临床意义：</strong>动风先兆，小儿智能发育不良</li>
+                </ul>
+            </div>
+            
+            <div class="concept">
+                <h3>吐舌</h3>
+                <img src="images/tushe.jpg"
+                 alt="吐舌"class="tongue-image">
+                <ul class="feature-list">
+                    <li><strong>特征：</strong>舌伸长而弛缓，经常微露出口外，又不立即收回</li>
+                    <li><strong>临床意义：</strong>心气已绝</li>
+                </ul>
+            </div>
+        </section>
+        
+        <footer>
+            <p>中医舌诊科普网站 &copy; 2023 | 本内容仅供参考，如有健康问题请咨询专业医师</p>
+        </footer>
+    </div>
+
+    <script>
+        // 标签切换功能
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                // 移除所有标签和内容区域的active类
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+                
+                // 为当前点击的标签和对应的内容区域添加active类
+                tab.classList.add('active');
+                const targetId = tab.getAttribute('data-target');
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
